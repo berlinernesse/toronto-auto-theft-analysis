@@ -35,8 +35,8 @@ This project uses Python to explore Toronto auto theft statistics and present th
 
 ```text
 toronto-auto-theft-analysis/
-├── Auto_Theft_Exploration.py
-├── Auto_Theft_Exploration_Report.docx
+├── data_exploration/Auto_Theft_Exploration.py
+├── reports/Auto_Theft_Exploration_Report.docx
 ├── charts/
 ├── datasets/
 ├── results/
@@ -46,8 +46,8 @@ toronto-auto-theft-analysis/
 
 **Directory descriptions**
 
-- `Auto_Theft_Exploration.py` — Main Python analysis script.
-- `Auto_Theft_Exploration_Report.docx` — Written project report.
+- `data_exploration/Auto_Theft_Exploration.py` — Main Python analysis script.
+- `reports/Auto_Theft_Exploration_Report.docx` — Written project report.
 - `charts/` — Generated data visualizations.
 - `datasets/` — Data files used in the analysis.
 - `results/` — Additional analysis outputs.
@@ -76,7 +76,7 @@ Discuss what the results reveal, acknowledge analytical limitations, and identif
 
 ## Key Findings
 
-*To be completed using the verified findings in `Auto_Theft_Exploration_Report.docx`.*
+*To be completed using the verified findings in `reports/Auto_Theft_Exploration_Report.docx`.*
 
 ## Data Source
 
@@ -104,7 +104,7 @@ pip install pandas numpy matplotlib seaborn
 Run the analysis:
 
 ```bash
-python Auto_Theft_Exploration.py
+python data_exploration/Auto_Theft_Exploration.py
 ```
 
 The script may require local dataset paths to be configured, depending on how the data files are loaded.

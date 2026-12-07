@@ -15,7 +15,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # Locate the CSV beside this script or in its datasets/ subfolder.
-project_folder = Path(__file__).resolve().parent
+project_folder = Path(__file__).resolve().parents[1]
 candidates = sorted((project_folder / 'datasets').glob('Auto_Theft_Open_Data_*.csv')) if (project_folder / 'datasets').exists() else []
 candidates += sorted(project_folder.glob('Auto_Theft_Open_Data_*.csv'))
 if not candidates:

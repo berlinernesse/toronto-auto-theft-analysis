@@ -4,7 +4,7 @@
 >
 > **Don't use `HousevsElsewhere_Model.ipynb`.** It predicts a different target (house vs elsewhere), so its scores and ROC curves don't apply here. Everything for this step is in `TimeBand_Model.ipynb`.
 
-This is the handoff from predictive model building (MJ) to model scoring and evaluation. The models are in `Predictive Model Building/TimeBand_Model.ipynb`, sections 1–8.
+This is the handoff from predictive model building (MJ) to model scoring and evaluation. The models are in `predictive_modeling/TimeBand_Model.ipynb`, sections 1–8.
 
 **The test rows have not been used for anything yet.** No model was scored on them, and no setting was picked with them. Scoring them is the first step of your part.
 
@@ -12,7 +12,7 @@ This is the handoff from predictive model building (MJ) to model scoring and eva
 
 **Label.** `time_band` comes from `OCC_HOUR`: Night 0–5, Morning 6–11, Afternoon 12–17, Evening 18–23. Evening is 44.0% of rows, Night 21.4%, Afternoon 20.8%, Morning 13.9%.
 
-**Data rules.** These are Peter's 4 December rules (`Data Modeling Report/Change_Log.md`).
+**Data rules.** These are Peter's 4 December rules (`reports/Change_Log.md`).
 - Six features: `LOCATION_TYPE`, `PREMISES_TYPE`, `NEIGHBOURHOOD_158`, `DIVISION`, `OCC_DOW`, `OCC_YEAR`.
 - `NSA`, blanks, and the six sentinel dates count as missing. Their rows are kept.
 - The gaps are filled inside each pipeline, from the training rows only.
@@ -45,7 +45,7 @@ These are training-row scores. They are not the final result. The comparison on 
 | `idx_train`, `idx_test` | The row numbers of the split, for finding `EVENT_UNIQUE_ID` |
 | `BAND_ORDER` | `["Night", "Morning", "Afternoon", "Evening"]` |
 
-To use them, make a notebook in the `Predictive Model Building` folder whose first cell is:
+To use them, make a notebook in the `predictive_modeling` folder whose first cell is:
 
 ```python
 %run TimeBand_Model.ipynb
